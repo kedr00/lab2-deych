@@ -317,24 +317,23 @@ goto menu
 ## 6. Скриншоты работы
 
 ### 6.1. Модуль 1 — выбор технологии
-![alt text](image.png)
+![chapter1](screenshots/ch1.png)
 
 ### 6.2. Модуль 2 — инспекция кода
-![alt text](image-1.png)
+![chapter1](screenshots/ch2.png)
 
 ### 6.3. Модуль 3 — сравнительный анализ
-![alt text](image-2.png)
+![chapter1](screenshots/ch3.png)
           
 ### 6.4. Главное меню `lab_system.bat`
-![alt text](image-3.png)
+![chapter1](screenshots/menu.png)
 
 ### 6.5. Прохождение всех трёх модулей последовательно (пункт 4)
-![alt text](image-4.png)
-![alt text](image-5.png)
+![chapter1](screenshots/all1.png)
+![chapter1](screenshots/all2.png)
 
 ### 6.6. Итоговый отчёт системы и файл `report.txt`
-![alt text](image-6.png)
-![alt text](image-7.png)
+![chapter1](screenshots/result.png)
 
 ---
 
